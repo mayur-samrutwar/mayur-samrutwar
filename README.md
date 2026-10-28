@@ -1,10 +1,10 @@
 hi, i'm `astro`. i engineer, code(since i was 12) and break things (security). i love robots, basketball, bikes and hikes.
 i have won more than 20 hackathons including ethglobals, base ai, virtuals robotics hackathon.
 
-currently, building the robotics development infrastructure. 
+currently, spending more time with servos, 3d printer and multimeter than my gf 
 
-contact if you are interested in robotics, kardishev scale or ai in bio.
-mayur@isaacprotocol.com
+contact if you are interested in robotics, bio-ai, world travel, or bikes
+mayur@mrsr.in
 
 linkedin: [linkedin](https://www.linkedin.com/in/mayurrrr/)
 
