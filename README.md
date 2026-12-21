@@ -1,12 +1,14 @@
-hi, i'm `astro`. i engineer, code(since i was 12) and break things (security). i love robots, basketball, bikes and hikes.
+hi, i'm `astro`. should i still brag about coding?
+
+i engineer, code(since i was 12) and break things (security). i love robots, basketball, bikes and hikes.
 i have won more than 20 hackathons including ethglobals, base ai, virtuals robotics hackathon.
 
-currently, spending more time with servos, 3d printer and multimeter than my gf 
+my daily screen time on laptop is 20hrs and currently, spending more time with servos, training policies for robots, 3d printer and multimeter than my gf.
 
-contact if you are interested in robotics, bio-ai, world travel, or bikes
-mayur@mrsr.in
+contact if you are interested in robotics, bio/ai, world travel, or bikes
+samrutwarmayur1@gmail.com
 
-linkedin: [linkedin](https://www.linkedin.com/in/mayurrrr/)
+
 
 <!---
 mayur-samrutwar/mayur-samrutwar is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
