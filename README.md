@@ -9,6 +9,7 @@ contact if you are interested in robotics, bio/ai, world travel, or bikes
 samrutwarmayur1@gmail.com
 
 
+[![Wildflowers swaying in the breeze](./garden.gif)](https://mrsr.in)
 
 <!---
 mayur-samrutwar/mayur-samrutwar is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
